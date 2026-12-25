@@ -1,5 +1,10 @@
 # Iron Vanguard
 
+|                                                                                                                                                                                                                                              |                                                                                                                                                                                                                                                     |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [![1](assets/1.png)](assets/1.png)                              | [![2](assets/2.png)](assets/2.png)                                     |
+| [![3](assets/3.png)](assets/3.png)                                    | [![4](assets/4.png)](assets/4.png)                                  |
+
 Iron Vanguard is a top-down tactical mech shooter for 1 to 4 players, built to run in the browser.
 
 Every mission drops a 4-mech squad into an industrial arena to destroy three relay towers and hold an extraction pad for 30 seconds. You can play solo with three AI wingmen, or host a co-op room with a 6-character code. Empty seats fill automatically with AI, and if someone disconnects mid-match, an AI pilot takes over their mech on the next tick until they reconnect.
