@@ -1,0 +1,24 @@
+{
+  "name": "@iron-vanguard/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@colyseus/bun-websockets": "^0.18.5",
+    "@colyseus/schema": "^5.0.53",
+    "@iron-vanguard/shared": "workspace:*",
+    "colyseus": "^0.18.12",
+    "drizzle-orm": "^0.45.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "typescript": "^5.8.3"
+  }
+}

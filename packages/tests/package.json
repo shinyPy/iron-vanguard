@@ -1,0 +1,19 @@
+{
+  "name": "@iron-vanguard/tests",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@colyseus/sdk": "^0.18.10",
+    "@iron-vanguard/server": "workspace:*",
+    "@iron-vanguard/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "typescript": "^5.8.3"
+  }
+}
